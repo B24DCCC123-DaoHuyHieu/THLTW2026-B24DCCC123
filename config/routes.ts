@@ -33,6 +33,11 @@ export default [
 		hideInMenu: true,
 	},
 	{
+		path: '/bangsolieu',
+		name: 'Bảng Số Liệu',
+		component: './Bangsolieu',
+	},
+	{
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',
