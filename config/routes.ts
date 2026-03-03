@@ -38,6 +38,22 @@ export default [
 		component: './Bangsolieu',
 	},
 	{
+		path: '/Cuahang',
+		name: 'Cửa Hàng',
+		component: './CuaHang',
+	},
+	{
+		path: '/thuchanh',
+		name: 'Bài 1- Trò chơi',
+		component: './thuchanh',
+	},
+	{
+		path: '/thuchanh1',
+		name: 'Bài 2- QUản lí học tập',
+		component: './thuchanh1',
+	},
+
+	{
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',
