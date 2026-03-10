@@ -52,7 +52,17 @@ export default [
 		name: 'Bài 2- QUản lí học tập',
 		component: './thuchanh1',
 	},
-
+	{
+		path: '/oantuti',
+		name: 'Oản tù tì',
+		component: './oantuti',
+	},
+	{
+		path: '/hethongquanli',
+		name: 'Hệ thống quả lý',
+		component: './hethongquanli',
+	},
+	
 	{
 		path: '/random-user',
 		name: 'RandomUser',
