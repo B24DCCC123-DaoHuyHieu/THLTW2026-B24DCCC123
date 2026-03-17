@@ -59,8 +59,14 @@ export default [
 	},
 	{
 		path: '/hethongquanli',
-		name: 'Hệ thống quả lý',
+		name: 'Hệ thống quản lý',
 		component: './hethongquanli',
+	},
+	{
+		path: 'ungdungdatlich',
+		name: 'Ứng dụng đặt lịch',
+		icon: 'OrderedListOutlined',
+		component: 'ungdungdatlich',
 	},
 	
 	{
@@ -75,6 +81,7 @@ export default [
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	
 
 	// DANH MUC HE THONG
 	// {
