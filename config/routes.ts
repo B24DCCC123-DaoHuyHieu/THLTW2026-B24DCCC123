@@ -1,5 +1,4 @@
 ﻿
-
 export default [
 	{
 		path: '/user',
@@ -38,11 +37,6 @@ export default [
 		component: './Bangsolieu',
 	},
 	{
-		path: '/Cuahang',
-		name: 'Cửa Hàng',
-		component: './CuaHang',
-	},
-	{
 		path: '/thuchanh',
 		name: 'Bài 1- Trò chơi',
 		component: './thuchanh',
@@ -59,16 +53,16 @@ export default [
 	},
 	{
 		path: '/hethongquanli',
+		icon: 'OrderedListOutlined',
 		name: 'Hệ thống quản lý',
 		component: './hethongquanli',
 	},
 	{
-		path: 'ungdungdatlich',
-		name: 'Ứng dụng đặt lịch',
+		path: '/quanli',
 		icon: 'OrderedListOutlined',
-		component: 'ungdungdatlich',
+		name: 'Quản lí văn bằng',
+		component: './quanli',
 	},
-	
 	{
 		path: '/random-user',
 		name: 'RandomUser',
