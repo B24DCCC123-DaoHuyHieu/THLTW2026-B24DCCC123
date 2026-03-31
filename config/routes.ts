@@ -64,6 +64,12 @@ export default [
 		component: './quanli',
 	},
 	{
+		path: '/caulacbo',
+		icon: 'OrderedListOutlined',
+		name: 'Quản lí câu lạc bộ',
+		component: './caulacbo',
+	},
+	{
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',
