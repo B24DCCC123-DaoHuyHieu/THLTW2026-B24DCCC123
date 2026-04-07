@@ -70,6 +70,12 @@ export default [
 		component: './caulacbo',
 	},
 	{
+		path: '/dulich',
+		icon: 'OrderedListOutlined',
+		name: 'Kế Hoạch Du Lịch',
+		component: './dulich',
+	},
+	{
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',
