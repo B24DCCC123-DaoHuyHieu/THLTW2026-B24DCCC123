@@ -35,45 +35,55 @@ export default [
 		path: '/bangsolieu',
 		name: 'Bảng Số Liệu',
 		component: './Bangsolieu',
+		icon: 'BarChartOutlined',
 	},
 	{
 		path: '/thuchanh',
 		name: 'Bài 1- Trò chơi',
 		component: './thuchanh',
+		icon:'PlayCircleOutlined',
 	},
 	{
 		path: '/thuchanh1',
 		name: 'Bài 2- QUản lí học tập',
 		component: './thuchanh1',
+		icon:'BookOutlined',
 	},
 	{
 		path: '/oantuti',
 		name: 'Oản tù tì',
 		component: './oantuti',
+		icon:'SmileOutlined',
 	},
 	{
 		path: '/hethongquanli',
-		icon: 'OrderedListOutlined',
+		icon: 'SettingOutlined',
 		name: 'Hệ thống quản lý',
 		component: './hethongquanli',
 	},
 	{
 		path: '/quanli',
-		icon: 'OrderedListOutlined',
+		icon: 'IdcardOutlined',
 		name: 'Quản lí văn bằng',
 		component: './quanli',
 	},
 	{
 		path: '/caulacbo',
-		icon: 'OrderedListOutlined',
+		icon: 'TeamOutlined',
 		name: 'Quản lí câu lạc bộ',
 		component: './caulacbo',
 	},
 	{
 		path: '/dulich',
-		icon: 'OrderedListOutlined',
+		icon: 'CompassOutlined',
 		name: 'Kế Hoạch Du Lịch',
 		component: './dulich',
+	},
+	{
+		path: '/quanlikhoahoc',
+		icon: 'AppstoreOutlined',
+		name: 'Quản Lí Khóa Học',
+		component: './QuanLiKhoaHoc',
 	},
 	{
 		path: '/random-user',
@@ -87,6 +97,7 @@ export default [
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+
 	
 
 	// DANH MUC HE THONG
