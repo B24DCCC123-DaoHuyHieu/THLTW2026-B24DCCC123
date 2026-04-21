@@ -86,6 +86,12 @@ export default [
 		component: './QuanLiKhoaHoc',
 	},
 	{
+		path: '/Blog',
+		icon: 'AppstoreOutlined',
+		name: 'Ứng dụng Blog',
+		component: './Blog',
+	},
+	{
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',
