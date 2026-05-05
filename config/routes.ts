@@ -92,6 +92,12 @@ export default [
 		component: './Blog',
 	},
 	{
+		path: '/Theodoi',
+		icon: 'AppstoreOutlined',
+		name: 'Theo Dõi Công Việc',
+		component: './Theodoi',
+	},
+	{
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',
